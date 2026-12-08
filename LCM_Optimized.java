@@ -1,0 +1,13 @@
+public class LCM_Optimized {
+    public static void main(String[] args) {
+        int a = 12, b = 18;
+        int x = a, y = b;
+        while(y!=0) {
+            int temp = y;
+            y = x%y;
+            x = temp;
+        }
+        int lcm = (a*b)/x;
+        System.out.println(lcm);
+    }
+}
